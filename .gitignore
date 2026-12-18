@@ -9,4 +9,5 @@ __pycache__/
 data/*.db
 data/*.sqlite*
 *.log
+*.egg-info/
 .DS_Store
